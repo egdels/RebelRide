@@ -1,29 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Primary colors -->
-    <color name="primary">#3F51B5</color>
-    <color name="primary_dark">#303F9F</color>
-    <color name="primary_light">#C5CAE9</color>
-    <color name="accent">#FF4081</color>
-    
-    <!-- Text colors -->
-    <color name="text_primary">#212121</color>
-    <color name="text_secondary">#757575</color>
-    <color name="text_white">#FFFFFF</color>
-    
-    <!-- Background colors -->
-    <color name="background_light">#FAFAFA</color>
-    <color name="background_card">#FFFFFF</color>
-    <color name="background_app">#F8F8F8</color>
-    <color name="background_log">#212121</color>
-    <color name="background_list">#F5F5F5</color>
-    
-    <!-- Divider colors -->
-    <color name="divider">#BDBDBD</color>
-    
-    <!-- Status colors -->
-    <color name="success">#4CAF50</color>
-    <color name="warning">#FFC107</color>
-    <color name="error">#F44336</color>
-    <color name="info">#2196F3</color>
+    <!-- Brand (taken from the launcher icon) -->
+    <color name="brand_red">#C62C2C</color>
+
+    <!-- Theme roles (light) -->
+    <color name="primary">#C62C2C</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#FFDAD5</color>
+    <color name="on_primary_container">#410002</color>
+    <color name="secondary_container">#F3E3E0</color>
+    <color name="on_secondary_container">#2C1512</color>
+    <color name="background">#FBF6F4</color>
+    <color name="on_background">#201A19</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#201A19</color>
+    <color name="surface_variant">#F3E3E0</color>
+    <color name="on_surface_variant">#5F5350</color>
+    <color name="outline">#B8A6A2</color>
+
+    <!-- Log -->
+    <color name="log_background">#201A19</color>
+    <color name="log_text">#EDE0DD</color>
+
+    <!-- Status indicator -->
+    <color name="status_idle">#9E9390</color>
+    <color name="status_busy">#E0962A</color>
+    <color name="status_success">#2E8B57</color>
+    <color name="status_error">#C62C2C</color>
 </resources>
